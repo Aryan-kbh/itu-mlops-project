@@ -17,6 +17,7 @@ data/images/raw/
 artifacts/
 models/
 mlflow-state/
+output/
 
 # Downloaded test images
 data/test/*.jpg
